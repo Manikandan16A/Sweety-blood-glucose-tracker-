@@ -58,6 +58,16 @@ The test setup independently sets `DATABASE_URL` to `TEST_DATABASE_URL` before l
 - Daily, month-to-date, and previous-calendar-month summaries include highest, lowest, average (one decimal place), and count. Daily reports list each time slot.
 - Paginated readings endpoint: `GET /readings?page=1&limit=20`.
 
+## Screenshots
+
+### Login
+
+![Sweety login screen](./screenshots/login.png)
+
+### Dashboard
+
+![Sweety dashboard with a daily glucose report and reading](./screenshots/dashboard.png)
+
 ## API overview
 
 Protected routes require `Authorization: Bearer <token>`.
